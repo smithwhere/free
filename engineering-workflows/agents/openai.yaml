@@ -1,0 +1,5 @@
+interface:
+  display_name: "Engineering Workflows"
+  short_description: "Disciplined software engineering workflows"
+  default_prompt: "Use $engineering-workflows for this software-engineering task."
+
